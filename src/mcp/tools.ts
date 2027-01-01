@@ -16,7 +16,7 @@ const messageSchema = z.object({
   content: z.string().min(1),
 });
 
-const metadataSchema = z.record(z.unknown()).optional();
+const metadataSchema = z.record(z.string(), z.unknown()).optional();
 const userIdSchema = z
   .string()
   .trim()
